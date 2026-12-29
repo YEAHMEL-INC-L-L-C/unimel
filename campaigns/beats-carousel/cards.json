@@ -1,0 +1,11 @@
+{
+  "url": "beats.yeahmel.com",
+  "price": "From $25",
+  "cards": [
+    { "type": "hook", "small": "the verse is ready.", "big": "Where’s\nthe beat?" },
+    { "type": "beat", "name": "EREOIGO", "bpm": 160, "key": "C# minor", "tags": ["Dark", "Trap"] },
+    { "type": "beat", "name": "LETSGO", "bpm": 172, "key": "E minor", "tags": ["Hard"] },
+    { "type": "beat", "name": "BELIKETHAT", "bpm": 117, "key": "B minor", "tags": [] },
+    { "type": "cta", "small": "preview it. license it.", "big": "Record\ntonight." }
+  ]
+}
