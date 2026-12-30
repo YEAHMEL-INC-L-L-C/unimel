@@ -6,6 +6,7 @@ The universe of YeahMel: music, videos, the 3D model, and the community.
 
 ## What's here
 
+- [`WORKFLOW.md`](WORKFLOW.md): how we work. Success is never the endpoint.
 - [`campaigns/beats-carousel`](campaigns/beats-carousel): carousel images and captions for the beat store
 
 ## Where everything goes
